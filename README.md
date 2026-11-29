@@ -6,7 +6,7 @@ Broker Trama Manager is a Python program that reads an Excel trama, checks every
 
 To use the program, run `python main.py` and choose an option from the menu. The steps are explained below.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.youtube.com/watch?v=TrhUmrN9lAM)
 
 # Relational Database
 
