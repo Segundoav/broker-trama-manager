@@ -1,0 +1,5 @@
+config.py
+broker.db
+*.xls
+__pycache__/
+.vscode/
