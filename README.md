@@ -21,7 +21,7 @@ The program builds each SQL command, sends it to the database, and uses the resu
 
 # Development Environment
 
-I used Visual Studio Code on Windows, with PowerShell as the terminal.![alt text](image.png)
+I used Visual Studio Code on Windows, with PowerShell as the terminal.
 
 The program is written in Python 3.11. It uses these libraries: `sqlite3` (database), `requests` (to call the API), `pandas` and `xlrd` (to read `.xls` files). The names and ID numbers are checked with the apiperu.dev API.
 
